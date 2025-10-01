@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First 3D Website</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Learning 3D DAY 1</h1>
+        <p class="subtitle">Exploring Three.js and 3D Graphics on the Web</p>
+    </header>
+
+    <div class="container">
+        <div class="info-section">
+            <h2>How It Works</h2>
+            <p class="info-text">
+                This page combines traditional HTML/CSS with a 3D element using <strong>Three.js</strong>, 
+                a JavaScript library that makes WebGL easier to use.
+            </p>
+            <p class="info-text">
+                The 3D scene contains:
+            </p>
+            <ul style="margin-left: 20px; line-height: 1.8;">
+                <li><strong>Scene:</strong> The 3D world container</li>
+                <li><strong>Camera:</strong> Your viewpoint into the scene</li>
+                <li><strong>Renderer:</strong> Draws everything to the canvas</li>
+                <li><strong>Objects:</strong> The cube, Plane and torus</li>
+                <li><strong>Lights:</strong> Illuminate the 3D objects</li>
+            </ul>
+
+            <div class="controls">
+                <h2>Controls</h2>
+                <button onclick="changeColor()">Change Color</button>
+                <button onclick="toggleRotation()">Pause</button>
+                <button onclick="addShape()">+</button>
+            </div>
+
+            <div class="tip">
+                <strong>💡 Tip:</strong> Try clicking and dragging on the 3D canvas to rotate the view!
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas3d"></canvas>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
